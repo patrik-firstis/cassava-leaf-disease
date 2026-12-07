@@ -1,8 +1,9 @@
 torch
-torchvision
+torchvision>=0.16   # v2.CutMix, v2.MixUp
 kagglehub
 numpy
 pandas
 scikit-learn
 pillow
 jupyterlab
+matplotlib
